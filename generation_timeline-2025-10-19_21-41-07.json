@@ -1,0 +1,138 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.3048835844648194,
+    "diversity_index": 0.07809360071704052,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 240,
+    "culled_count": 41,
+    "culled_preview": [
+      "卡厄斯兰那",
+      "NesoiHelios-8596",
+      "ThanatosSelene-2186",
+      "PhysisKrios-9492",
+      "RheaEchidna-2826"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "zeitgeist_suppression",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 1.9681364193449744,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5119045693500883
+      ],
+      [
+        "理性",
+        1.5074005048125914
+      ],
+      [
+        "天空",
+        1.5018961446764776
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 101,
+    "golden_ones": 12,
+    "avg_score": 3.5798688104779313,
+    "diversity_index": 0.1498836327735876,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 202,
+    "culled_count": 47,
+    "culled_preview": [
+      "AionTyphon-2132",
+      "PhysisKoios-4140",
+      "ThemisThanatos-1085",
+      "NesoiHypnos-9053",
+      "NeikosTheia-8627"
+    ],
+    "visitor_event": {
+      "type": "malicious",
+      "visitor": "NyxO227-7",
+      "param": "culling_strength"
+    },
+    "aeonic_event": null,
+    "intervention": "zeitgeist_suppression",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.1093892242036407,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.141826784185466
+      ],
+      [
+        "律法",
+        1.1030295260250567
+      ],
+      [
+        "理性",
+        1.0759574330871409
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 89,
+    "golden_ones": 12,
+    "avg_score": 4.701037693246304,
+    "diversity_index": 0.17410295184011362,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 16,
+    "num_encounters_est": 178,
+    "culled_count": 45,
+    "culled_preview": [
+      "UranusNesoi-5694",
+      "ThemisEos-3682",
+      "PhysisThalassa-3649",
+      "AsteriaErebus-8749",
+      "AionNyx-5195"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "zeitgeist_suppression",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.6827792802607737,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        0.9622860824035854
+      ],
+      [
+        "理性",
+        0.9501991811221407
+      ],
+      [
+        "岁月",
+        0.8444655411783604
+      ]
+    ]
+  }
+]

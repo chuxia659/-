@@ -1,0 +1,11 @@
+# Keep the repo pushable to GitHub; exclude heavy/generated artifacts
+/.venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+*.clog
+Tiemu.zip
+zz_battle.exe
+logs/archive/
+models/Qwen-Image-Edit-2509-Q8_0.gguf

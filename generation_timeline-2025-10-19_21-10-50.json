@@ -1,0 +1,134 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 140,
+    "golden_ones": 0,
+    "avg_score": 1.933755484204411,
+    "diversity_index": 0.25171028608583274,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 280,
+    "culled_count": 37,
+    "culled_preview": [
+      "RheaAnanke-9293",
+      "NeikosUranus-5482",
+      "ThemisNyx-5427",
+      "KoiosOkeanos-1265",
+      "EchidnaKrios-4242"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "outsider_injection",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.2637690619640045,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5105859897485412
+      ],
+      [
+        "理性",
+        1.5067409097715871
+      ],
+      [
+        "负世",
+        1.5017951284078006
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 113,
+    "golden_ones": 12,
+    "avg_score": 2.7996926532449486,
+    "diversity_index": 0.3028348492205563,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 20,
+    "num_encounters_est": 226,
+    "culled_count": 52,
+    "culled_preview": [
+      "HeliosGaea-9303",
+      "ChronosThalassa-1760",
+      "ThalassaMetis-7998",
+      "HeliosPhysis-1847",
+      "ThemisHypnos-7566"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.522401088752132,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "死亡",
+        1.0796939741820095
+      ],
+      [
+        "负世",
+        1.0744026001632523
+      ],
+      [
+        "纷争",
+        1.0678704252165514
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 92,
+    "golden_ones": 12,
+    "avg_score": 4.156217837365227,
+    "diversity_index": 0.21179221923954927,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 18,
+    "num_encounters_est": 184,
+    "culled_count": 47,
+    "culled_preview": [
+      "AsteriaKoios-3619",
+      "GaeaHypnos-8462",
+      "LetoEchidna-8773",
+      "ChaosPallas-1300",
+      "AsteriaMetis-4543"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.5363067808917545,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "浪漫",
+        0.9520743899419902
+      ],
+      [
+        "负世",
+        0.846041604728609
+      ],
+      [
+        "海洋",
+        0.8277516141207887
+      ]
+    ]
+  }
+]

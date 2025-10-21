@@ -1,0 +1,131 @@
+[
+  {
+    "generation": 9,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.270402846154367,
+    "diversity_index": 0.06635631597711211,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 240,
+    "culled_count": 43,
+    "culled_preview": [
+      "NyxOurea-2182",
+      "ThemisAnanke-1463",
+      "ErebusSelene-5945",
+      "EosPhoebe-7126",
+      "SeleneNesoi-3137"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "zeitgeist_suppression",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.2737807826838456,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5118568684382792
+      ],
+      [
+        "理性",
+        1.5075113499662338
+      ],
+      [
+        "负世",
+        1.5018632946836723
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "population": 100,
+    "golden_ones": 12,
+    "avg_score": 3.4633359223882945,
+    "diversity_index": 0.19513631320451125,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 200,
+    "culled_count": 45,
+    "culled_preview": [
+      "TethysAion-2392",
+      "PhoebeChronos-4885",
+      "HeliosAstraeus-9951",
+      "AsteriaChaos-2236",
+      "GaeaChaos-6340"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "zeitgeist_suppression",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.701788749425129,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "律法",
+        1.1336957991123198
+      ],
+      [
+        "岁月",
+        1.0905748188495634
+      ],
+      [
+        "大地",
+        1.0733181752264498
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "population": 89,
+    "golden_ones": 12,
+    "avg_score": 4.221360825449184,
+    "diversity_index": 0.2062743585322428,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 17,
+    "num_encounters_est": 178,
+    "culled_count": 55,
+    "culled_preview": [
+      "MetisSelene-1991",
+      "AionErebus-2939",
+      "HyperionKoios-1957",
+      "HemeraKrios-4426",
+      "AsteriaPallas-7033"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "zeitgeist_suppression",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.8804225195883024,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "岁月",
+        0.8612779906392096
+      ],
+      [
+        "律法",
+        0.855673719793558
+      ],
+      [
+        "大地",
+        0.8529723497480153
+      ]
+    ]
+  }
+]

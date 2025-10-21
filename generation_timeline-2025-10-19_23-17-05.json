@@ -1,0 +1,134 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 3.21001444896639,
+    "diversity_index": 0.4297292958502857,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 20,
+    "num_encounters_est": 240,
+    "culled_count": 25,
+    "culled_preview": [
+      "LetoHemera-7954",
+      "ThanatosNesoi-2515",
+      "OureaMetis-1591",
+      "HemeraChaos-6886",
+      "AsteriaUranus-1966"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "path_schism",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 6.028307972027767,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5112396350686759
+      ],
+      [
+        "理性",
+        1.5070603161362506
+      ],
+      [
+        "负世",
+        1.5022677330811947
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 109,
+    "golden_ones": 12,
+    "avg_score": 6.268662942923851,
+    "diversity_index": 0.4056103744201948,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 11,
+    "num_encounters_est": 218,
+    "culled_count": 57,
+    "culled_preview": [
+      "来古士",
+      "HemeraPontus-1279",
+      "NyxGaea-1322",
+      "UranusThalassa-6423",
+      "SeleneLans-1953"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 6.332465548884228,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "岁月",
+        1.096004958450794
+      ],
+      [
+        "大地",
+        1.0950975745916365
+      ],
+      [
+        "纷争",
+        1.0692404163504825
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 88,
+    "golden_ones": 12,
+    "avg_score": 8.467001224316,
+    "diversity_index": 0.4977215579801906,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 11,
+    "num_encounters_est": 176,
+    "culled_count": 52,
+    "culled_preview": [
+      "OkeanosPhoebe-3082",
+      "PhysisChaos-4399",
+      "EchidnaNyx-9336",
+      "AetherSelene-4856",
+      "OureaKoios-3250"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 12.480671383361596,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "大地",
+        1.064960449039936
+      ],
+      [
+        "岁月",
+        0.8531545682251451
+      ],
+      [
+        "理性",
+        0.8121853855551437
+      ]
+    ]
+  }
+]

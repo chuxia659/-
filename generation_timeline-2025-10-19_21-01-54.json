@@ -1,0 +1,134 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.000082483338978,
+    "diversity_index": 0.07988841084293072,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 240,
+    "culled_count": 50,
+    "culled_preview": [
+      "AetherOurea-7611",
+      "PhoebeMetis-5606",
+      "AstraeusAsteria-4193",
+      "LetoChronos-2651",
+      "ThemisKoios-4523"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "conformity_plague",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.1786163672806476,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.511958119756603
+      ],
+      [
+        "理性",
+        1.5073198878161553
+      ],
+      [
+        "负世",
+        1.5018114390939845
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 97,
+    "golden_ones": 12,
+    "avg_score": 3.465484344697863,
+    "diversity_index": 0.2419470883557253,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 194,
+    "culled_count": 46,
+    "culled_preview": [
+      "卡厄斯兰那",
+      "KriosAsteria-2128",
+      "UranusOkeanos-9072",
+      "IapetusAion-6159",
+      "MnemosyneTheia-9162"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.5256542472120698,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "天空",
+        1.08252163845579
+      ],
+      [
+        "纷争",
+        1.0701678784151774
+      ],
+      [
+        "大地",
+        1.068170654773712
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 87,
+    "golden_ones": 12,
+    "avg_score": 4.710811727069147,
+    "diversity_index": 0.2862322029025944,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 16,
+    "num_encounters_est": 174,
+    "culled_count": 41,
+    "culled_preview": [
+      "UranusGaea-7213",
+      "NesoiPhysis-4728",
+      "PhysisChronos-8061",
+      "PhoebeThalassa-7478",
+      "NesoiTartarus-1840"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.9459735725243497,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "大地",
+        0.7860202966630457
+      ],
+      [
+        "理性",
+        0.7718522953850662
+      ],
+      [
+        "纷争",
+        0.7612560472963245
+      ]
+    ]
+  }
+]

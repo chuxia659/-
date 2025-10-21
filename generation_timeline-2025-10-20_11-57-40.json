@@ -1,0 +1,134 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 140,
+    "golden_ones": 0,
+    "avg_score": 2.0661977698015317,
+    "diversity_index": 0.30568366710554995,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 18,
+    "num_encounters_est": 280,
+    "culled_count": 53,
+    "culled_preview": [
+      "PersesHelios-2864",
+      "AetherChronos-5545",
+      "KoiosLeto-6916",
+      "MetisTyphon-7000",
+      "TartarusEchidna-9292"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "outsider_injection",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.102115996532762,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5108165784663539
+      ],
+      [
+        "理性",
+        1.5070338589188534
+      ],
+      [
+        "天空",
+        1.5017707682140156
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 106,
+    "golden_ones": 12,
+    "avg_score": 3.3699091782430997,
+    "diversity_index": 0.4268743727568828,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 17,
+    "num_encounters_est": 212,
+    "culled_count": 60,
+    "culled_preview": [
+      "EchidnaMetis-9172",
+      "MetisIapetus-9280",
+      "ThemisEos-4529",
+      "ErebusLeto-8817",
+      "LetoHyperion-8369"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 4.734809819815749,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "浪漫",
+        1.1668320924043654
+      ],
+      [
+        "理性",
+        1.128388151313594
+      ],
+      [
+        "负世",
+        1.1081989677618627
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 85,
+    "golden_ones": 12,
+    "avg_score": 4.97063749570136,
+    "diversity_index": 0.2049260896407148,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 14,
+    "num_encounters_est": 170,
+    "culled_count": 41,
+    "culled_preview": [
+      "ChronosSelene-8451",
+      "LetoHemera-2927",
+      "RheaPontus-8425",
+      "TethysHypnos-8913",
+      "LansNesoi-4431"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.4501661197086024,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "理性",
+        0.9266003027535192
+      ],
+      [
+        "浪漫",
+        0.9194940677285193
+      ],
+      [
+        "岁月",
+        0.9046403093636034
+      ]
+    ]
+  }
+]

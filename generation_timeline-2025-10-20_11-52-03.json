@@ -1,0 +1,138 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.237950513569656,
+    "diversity_index": 0.08895436929420913,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 240,
+    "culled_count": 40,
+    "culled_preview": [
+      "RheaErebus-6234",
+      "ThemisMetis-2009",
+      "IapetusAether-1197",
+      "ChronosAsteria-3014",
+      "ErebusAsteria-8103"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.051201682381479,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5120243545007501
+      ],
+      [
+        "理性",
+        1.5074351228391778
+      ],
+      [
+        "负世",
+        1.5018649926996126
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 102,
+    "golden_ones": 12,
+    "avg_score": 3.399660186217266,
+    "diversity_index": 0.21022778469967296,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 204,
+    "culled_count": 45,
+    "culled_preview": [
+      "EosNesoi-1242",
+      "SeleneChronos-6919",
+      "TethysPerses-2540",
+      "PhoebeOkeanos-7119",
+      "AetherEchidna-9500"
+    ],
+    "visitor_event": {
+      "type": "malicious",
+      "visitor": "XylarZ882-7",
+      "param": "culling_strength"
+    },
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.322809375481737,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "负世",
+        1.1255186176817196
+      ],
+      [
+        "纷争",
+        1.1129452099097805
+      ],
+      [
+        "理性",
+        1.109838568313904
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 90,
+    "golden_ones": 12,
+    "avg_score": 4.323793964957637,
+    "diversity_index": 0.1945110212953585,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 16,
+    "num_encounters_est": 180,
+    "culled_count": 50,
+    "culled_preview": [
+      "EosGaea-5317",
+      "PallasLeto-9679",
+      "LansSelene-2476",
+      "MetisSelene-9442",
+      "卡厄斯兰那"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.585096858086672,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "理性",
+        0.8509755254333603
+      ],
+      [
+        "海洋",
+        0.8221000796556471
+      ],
+      [
+        "律法",
+        0.8006606961041687
+      ]
+    ]
+  }
+]

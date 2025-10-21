@@ -1,0 +1,134 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.234915416702234,
+    "diversity_index": 0.08895436929420913,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 240,
+    "culled_count": 47,
+    "culled_preview": [
+      "NeikosRhea-3215",
+      "UranusOurea-7933",
+      "KoiosAion-7908",
+      "ThemisPallas-6067",
+      "TyphonRhea-2128"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.243550687552056,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5120133456418572
+      ],
+      [
+        "理性",
+        1.5075945699581053
+      ],
+      [
+        "负世",
+        1.5019012705793848
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 98,
+    "golden_ones": 12,
+    "avg_score": 3.326123106192686,
+    "diversity_index": 0.194189986157366,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 196,
+    "culled_count": 46,
+    "culled_preview": [
+      "SelenePhysis-8194",
+      "AsteriaPerses-8438",
+      "HyperionOkeanos-4128",
+      "EosKoios-6402",
+      "NesoiHypnos-5127"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.6400271821407015,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.1441865813774066
+      ],
+      [
+        "死亡",
+        1.1092460706830023
+      ],
+      [
+        "诡计",
+        1.0883077114820479
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 88,
+    "golden_ones": 12,
+    "avg_score": 4.90078217764161,
+    "diversity_index": 0.24769383765905958,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 16,
+    "num_encounters_est": 176,
+    "culled_count": 38,
+    "culled_preview": [
+      "AionOkeanos-1629",
+      "AionThalassa-8984",
+      "IapetusTheia-9706",
+      "卡厄斯兰那",
+      "MetisPhysis-3839"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.9499611081764763,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "死亡",
+        0.9266761182248591
+      ],
+      [
+        "海洋",
+        0.8773540178686379
+      ],
+      [
+        "纷争",
+        0.8721010673542365
+      ]
+    ]
+  }
+]

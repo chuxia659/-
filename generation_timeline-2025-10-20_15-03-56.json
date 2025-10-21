@@ -1,0 +1,137 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.296540310206062,
+    "diversity_index": 0.10867532491239656,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 18,
+    "num_encounters_est": 240,
+    "culled_count": 51,
+    "culled_preview": [
+      "PhysisNyx-2590",
+      "RheaAsteria-2426",
+      "NesoiHelios-2544",
+      "AstraeusTheia-8035",
+      "MetisPhoebe-8514"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "world_events_applied": [],
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.003824723923733,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5120036257093763
+      ],
+      [
+        "理性",
+        1.507514454798872
+      ],
+      [
+        "负世",
+        1.5018688112909524
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 96,
+    "golden_ones": 12,
+    "avg_score": 3.189917720067976,
+    "diversity_index": 0.24927419813883483,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 192,
+    "culled_count": 54,
+    "culled_preview": [
+      "AionChronos-4476",
+      "AsteriaThanatos-6869",
+      "TartarusAnanke-7604",
+      "PhoebeMetis-2876",
+      "TartarusThemis-9050"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "world_events_applied": [],
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.2760409471925667,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "浪漫",
+        1.0745973858982323
+      ],
+      [
+        "律法",
+        1.0719670105725525
+      ],
+      [
+        "纷争",
+        1.0700864047830185
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 83,
+    "golden_ones": 12,
+    "avg_score": 4.581053609086442,
+    "diversity_index": 0.18942695388948202,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 15,
+    "num_encounters_est": 166,
+    "culled_count": 39,
+    "culled_preview": [
+      "EchidnaChaos-1064",
+      "OureaIapetus-1417",
+      "AsteriaAnanke-7046",
+      "LetoKrios-1191",
+      "ChronosNesoi-9803"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "world_events_applied": [],
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.4302917087088236,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "门径",
+        0.8928722659498451
+      ],
+      [
+        "大地",
+        0.824893311075866
+      ],
+      [
+        "死亡",
+        0.8224287496786563
+      ]
+    ]
+  }
+]

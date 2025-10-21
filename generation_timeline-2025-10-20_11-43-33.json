@@ -1,0 +1,134 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 140,
+    "golden_ones": 0,
+    "avg_score": 1.9641444194168596,
+    "diversity_index": 0.2585424194958618,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 280,
+    "culled_count": 53,
+    "culled_preview": [
+      "KriosTyphon-7095",
+      "PontusNeikos-1367",
+      "OureaNyx-4264",
+      "SeleneEchidna-6544",
+      "EosPerses-5960"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "outsider_injection",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.022429898306312,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5107298490036378
+      ],
+      [
+        "理性",
+        1.5069942844674213
+      ],
+      [
+        "天空",
+        1.5019085470517917
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 106,
+    "golden_ones": 12,
+    "avg_score": 2.999737527821266,
+    "diversity_index": 0.3377045668040355,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 18,
+    "num_encounters_est": 212,
+    "culled_count": 57,
+    "culled_preview": [
+      "PallasHypnos-5637",
+      "AstraeusChaos-9749",
+      "AetherRhea-7653",
+      "AetherGaea-4396",
+      "HeliosPhysis-1488"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 5.120163506048163,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "海洋",
+        1.1445552736520765
+      ],
+      [
+        "理性",
+        1.111791195696772
+      ],
+      [
+        "诡计",
+        1.0917899526655672
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 86,
+    "golden_ones": 12,
+    "avg_score": 4.370003295789715,
+    "diversity_index": 0.16806726959510926,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 16,
+    "num_encounters_est": 172,
+    "culled_count": 49,
+    "culled_preview": [
+      "OkeanosLans-3263",
+      "PontusLans-9467",
+      "TartarusKrios-4329",
+      "PallasRhea-2089",
+      "IapetusPallas-8865"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 6.013323950984422,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "海洋",
+        0.8914545467495917
+      ],
+      [
+        "理性",
+        0.8811459738587928
+      ],
+      [
+        "负世",
+        0.8502667572984378
+      ]
+    ]
+  }
+]

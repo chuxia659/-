@@ -1,0 +1,138 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.174497408790663,
+    "diversity_index": 0.08895436929420913,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 240,
+    "culled_count": 46,
+    "culled_preview": [
+      "ErebusIapetus-2986",
+      "来古士",
+      "HyperionGaea-3023",
+      "TartarusMnemosyne-6342",
+      "HeliosGaea-3963"
+    ],
+    "visitor_event": {
+      "type": "malicious",
+      "visitor": "NyxJ590 the Wanderer",
+      "param": "culling_strength"
+    },
+    "aeonic_event": "purification",
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 5.208236305840931,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5118459897717276
+      ],
+      [
+        "理性",
+        1.50734242620804
+      ],
+      [
+        "负世",
+        1.5019285096163388
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 99,
+    "golden_ones": 12,
+    "avg_score": 5.677556014990442,
+    "diversity_index": 0.5386600235299962,
+    "dominant_path": "同谐",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 18,
+    "num_encounters_est": 198,
+    "culled_count": 41,
+    "culled_preview": [
+      "AstraeusThanatos-4975",
+      "HyperionKrios-7165",
+      "AionPerses-7933",
+      "ThalassaPontus-2660",
+      "LansOkeanos-4234"
+    ],
+    "visitor_event": null,
+    "aeonic_event": "singularity",
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 5.381166705464078,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "律法",
+        1.0719574291259049
+      ],
+      [
+        "纷争",
+        1.0661527102858832
+      ],
+      [
+        "理性",
+        1.062264515807358
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 91,
+    "golden_ones": 12,
+    "avg_score": 5.206862208115101,
+    "diversity_index": 0.5309215258496874,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 13,
+    "num_encounters_est": 182,
+    "culled_count": 56,
+    "culled_preview": [
+      "RheaOkeanos-7672",
+      "MnemosyneNeikos-6312",
+      "TyphonAsteria-6238",
+      "AstraeusAion-1518",
+      "HyperionKrios-4629"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "minority_subsidy",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 3.18282664781784,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "岁月",
+        0.8257117136288432
+      ],
+      [
+        "律法",
+        0.8212389234825967
+      ],
+      [
+        "死亡",
+        0.8189224978815762
+      ]
+    ]
+  }
+]

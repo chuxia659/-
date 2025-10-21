@@ -1,0 +1,134 @@
+[
+  {
+    "generation": 9,
+    "cycle_index": 0,
+    "population": 120,
+    "golden_ones": 0,
+    "avg_score": 2.019558747563662,
+    "diversity_index": 0.07988841084293072,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 240,
+    "culled_count": 40,
+    "culled_preview": [
+      "PhysisKoios-2631",
+      "KoiosRhea-7888",
+      "ErebusIapetus-9114",
+      "KriosPhoebe-5058",
+      "TethysLeto-7567"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": "conformity_plague",
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.136936375211941,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "纷争",
+        1.5119684156195023
+      ],
+      [
+        "理性",
+        1.5073825786391173
+      ],
+      [
+        "天空",
+        1.5019960751566876
+      ]
+    ]
+  },
+  {
+    "generation": 10,
+    "cycle_index": 0,
+    "population": 102,
+    "golden_ones": 12,
+    "avg_score": 3.3757656358600046,
+    "diversity_index": 0.13890847569660783,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 19,
+    "num_encounters_est": 204,
+    "culled_count": 49,
+    "culled_preview": [
+      "AionPhoebe-9757",
+      "LetoChronos-1792",
+      "PontusHelios-6074",
+      "UranusEos-3447",
+      "HeliosHypnos-9547"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.316287130677909,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "死亡",
+        1.1327466845512388
+      ],
+      [
+        "纷争",
+        1.1167666548848085
+      ],
+      [
+        "理性",
+        1.092105412574743
+      ]
+    ]
+  },
+  {
+    "generation": 11,
+    "cycle_index": 0,
+    "population": 88,
+    "golden_ones": 12,
+    "avg_score": 4.7095436782336195,
+    "diversity_index": 0.20936347974432787,
+    "dominant_path": "毁灭",
+    "parliament_dominant": "毁灭",
+    "parliament_seats": 16,
+    "num_encounters_est": 176,
+    "culled_count": 45,
+    "culled_preview": [
+      "卡厄斯兰那",
+      "LetoRhea-5573",
+      "ChaosKoios-1403",
+      "AionSelene-1554",
+      "来古士"
+    ],
+    "visitor_event": null,
+    "aeonic_event": null,
+    "intervention": null,
+    "stagnation_global": 0,
+    "stagnation_baie": 0,
+    "reincarnator": {
+      "name": "白厄",
+      "score": 2.7780945537062256,
+      "seeds": 0
+    },
+    "blueprint_top3": [
+      [
+        "死亡",
+        0.8784818834066389
+      ],
+      [
+        "浪漫",
+        0.8512598380818961
+      ],
+      [
+        "门径",
+        0.8395819971710442
+      ]
+    ]
+  }
+]
